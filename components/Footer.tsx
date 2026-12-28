@@ -50,6 +50,8 @@ export default function Footer() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
               <Link
                 href="https://forms.gle/L8Pks6BRwxJZcAk97"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="group inline-flex items-center justify-center gap-2 rounded-full bg-forest px-6 py-3.5 font-medium text-white transition-colors hover:bg-forest-dark"
               >
                 Apply to start a chapter

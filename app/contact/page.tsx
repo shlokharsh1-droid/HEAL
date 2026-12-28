@@ -85,6 +85,8 @@ export default function ContactPage() {
                 <p className="mt-4 flex-1 leading-relaxed text-faint">{a.body}</p>
                 <Link
                   href={a.href}
+                  target={a.href.startsWith("https://") ? "_blank" : undefined}
+                  rel={a.href.startsWith("https://") ? "noopener noreferrer" : undefined}
                   className="group mt-8 inline-flex items-center gap-2 font-medium text-forest"
                 >
                   {a.action}

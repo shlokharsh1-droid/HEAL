@@ -21,7 +21,7 @@ const audiences = [
   {
     title: "Students",
     body: "If you are thinking about starting a chapter, the short chapter application is the best place to begin. It takes about five minutes, and we reply to every applicant by email.",
-    href: "/apply",
+    href: "https://forms.gle/L8Pks6BRwxJZcAk97",
     action: "Apply to start a chapter",
   },
   {

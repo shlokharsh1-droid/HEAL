@@ -23,7 +23,7 @@ const chapterParts = [
   },
   {
     title: "Mentors",
-    body: "Teams are paired with mentors, such as researchers, physicians, and graduate students, who review the work as it develops and help when a team runs into something it cannot solve alone.",
+    body: "We give chapters guidelines for finding mentors, such as researchers, physicians, and graduate students, who can review the work as it develops and help when a team runs into something it cannot solve alone.",
   },
   {
     title: "Milestones",
@@ -72,8 +72,7 @@ const chapterDecides = [
 
 const healProvides = [
   "Nonprofit status through our fiscal sponsor",
-  "Funding for materials and competition fees",
-  "Access to mentors for project teams",
+  "Guidelines for finding mentors for project teams",
   "The launch kit, training, and ongoing support",
 ];
 
@@ -88,7 +87,7 @@ export default function AboutPage() {
             Each chapter organizes its members into small teams that build
             health technology, conduct research, prepare competition entries,
             or run community health programs, and we support those chapters
-            with funding, mentorship, and the administrative work that a school
+            with resources, mentorship guidelines, and the administrative work that a school
             club would struggle to handle by itself.
           </p>
         }

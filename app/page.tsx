@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `${orgName} | Student-Led Health Innovation Nonprofit`,
     description:
-      "HEAL chapters give high school students the funding, mentorship, and structure to build health technology, carry out research, enter competitions, and run community health programs.",
+      "HEAL chapters give high school students the structure, resources, and guidance to build health technology, carry out research, enter competitions, and run community health programs.",
   },
 };
 
@@ -48,7 +48,7 @@ const phases = [
   {
     label: "Winter",
     title: "Build a first version",
-    body: "Teams produce a prototype, a draft paper, or a pilot session, and their mentors review it with them while there is still time to change course.",
+    body: "Teams produce a prototype, a draft paper, or a pilot session, and get feedback on it while there is still time to change course.",
   },
   {
     label: "Spring",
@@ -68,16 +68,12 @@ const founderSupport = [
     body: "Your chapter operates under our 501(c)(3) fiscal sponsorship from the first week, so it can accept tax-deductible donations and apply for grants without incorporating.",
   },
   {
-    title: "Project funding",
-    body: "Micro-grants for materials and hardware, along with coverage of competition entry fees.",
-  },
-  {
     title: "Launch kit",
     body: "A chapter constitution, an advisor pitch, recruitment materials, meeting agendas, and project worksheets.",
   },
   {
-    title: "Mentorship",
-    body: "Access to the researchers, physicians, and graduate students who advise HEAL project teams.",
+    title: "Mentorship guidelines",
+    body: "Step-by-step guidance on finding researchers, physicians, and graduate students to give your teams feedback, including how to reach out and what to ask for.",
   },
   {
     title: "Leadership record",
@@ -146,9 +142,8 @@ export default function HomePage() {
                   We organized our club around projects instead, and once that
                   was working we set it up so that students at other schools
                   could do the same. Each chapter runs its own teams, while we
-                  provide nonprofit status through our fiscal sponsor, funding
-                  for materials and competitions, mentors, and the documents a
-                  new chapter needs.
+                  provide nonprofit status through our fiscal sponsor, guidelines
+                  for finding mentors, and the documents a new chapter needs.
                 </p>
               </Reveal>
             </div>

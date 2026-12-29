@@ -152,13 +152,13 @@ export default function StartAChapterPage() {
               </p>
             </Reveal>
           </div>
-          <ol className="mt-14 grid gap-px overflow-hidden rounded-[1.75rem] border border-line bg-line md:grid-cols-2 lg:grid-cols-3">
+          <ol className="mt-14 grid gap-px overflow-hidden rounded-[1.75rem] border border-line bg-line md:grid-cols-2 lg:grid-cols-6">
             {benefits.map((b, i) => (
               <Reveal
                 as="li"
                 key={b.title}
                 delay={(i % 3) * 0.06}
-                className="flex flex-col bg-paper p-8 transition-colors hover:bg-white"
+                className={`flex flex-col bg-paper p-8 transition-colors hover:bg-white ${i < 3 ? "lg:col-span-2" : "lg:col-span-3"} ${i === benefits.length - 1 && benefits.length % 2 === 1 ? "md:col-span-2" : ""}`}
               >
                 <span className="font-display font-medium text-[2.04rem] leading-none text-fern">
                   {String(i + 1).padStart(2, "0")}

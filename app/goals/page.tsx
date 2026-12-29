@@ -121,13 +121,7 @@ export default function GoalsPage() {
     <>
       <PageHero
         title="Our goals"
-        intro={
-          <p>
-            These goals guide how we spend our time and our funding. We have
-            written them plainly so that students, advisors, and donors can see
-            exactly what we are trying to do and hold us to it.
-          </p>
-        }
+        intro={null}
       />
 
       {/* Goals */}

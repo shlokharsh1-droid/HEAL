@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: `%s | ${orgName}`,
   },
   description:
-    "HEAL is a student-led nonprofit whose chapters give high school students the funding, mentorship, and structure to build health technology, carry out research, enter competitions, and run community health programs.",
+    "HEAL is a student-led nonprofit whose chapters give high school students the structure, resources, and guidance to build health technology, carry out research, enter competitions, and run community health programs.",
   openGraph: {
     siteName: orgName,
     type: "website",

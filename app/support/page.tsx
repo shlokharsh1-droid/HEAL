@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
-import { ArtifactStage, LedgerArtifact } from "@/components/Artifacts";
 import {
   orgName,
   donationUrl,
@@ -76,7 +75,7 @@ export default function SupportPage() {
 
       {/* Where donations go */}
       <section className="border-t border-line">
-        <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 py-24 sm:px-8 sm:py-32 lg:grid-cols-2 lg:gap-20">
+        <div className="mx-auto max-w-4xl px-5 py-24 sm:px-8 sm:py-32">
           <div>
             <Reveal>
               <h2 className="display text-[2.21rem] text-ink sm:text-[3.06rem]">
@@ -107,11 +106,6 @@ export default function SupportPage() {
               ))}
             </ol>
           </div>
-          <Reveal delay={0.1}>
-            <ArtifactStage className="min-h-[32rem]">
-              <LedgerArtifact />
-            </ArtifactStage>
-          </Reveal>
         </div>
       </section>
 

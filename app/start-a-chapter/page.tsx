@@ -9,7 +9,7 @@ import { orgName, contactEmail } from "@/lib/config";
 export const metadata: Metadata = {
   title: "Start a Chapter",
   description:
-    "Start a HEAL chapter at your school. Chapters receive 501(c)(3) fiscal sponsorship, project funding, a complete launch kit, mentorship for their teams, and a documented leadership role for the founder.",
+    "Start a HEAL chapter at your school. Chapters receive 501(c)(3) fiscal sponsorship, a complete launch kit, guidelines for finding mentors, and a documented leadership role for the founder.",
   openGraph: {
     title: `Start a Chapter | ${orgName}`,
     description:
@@ -23,16 +23,12 @@ const benefits = [
     body: "Your chapter operates under our 501(c)(3) fiscal sponsorship, so it can accept tax-deductible donations and apply for grants without incorporating or filing anything with the IRS.",
   },
   {
-    title: "Funding for projects and competitions",
-    body: "Chapters receive micro-grants for materials and hardware, and we pay competition registration fees directly, so a team's budget does not limit what it can attempt.",
-  },
-  {
     title: "A complete launch kit",
     body: "The kit includes a chapter constitution, a pitch for your faculty advisor, recruitment materials, meeting agendas, and project worksheets, which together cover what you need for a strong first semester.",
   },
   {
-    title: "Mentorship for your teams",
-    body: "Your teams are paired with researchers, physicians, and graduate students who review their work, advise on methods, and help them through the parts of a project where students usually get stuck.",
+    title: "Guidelines for finding mentors",
+    body: "We give you a clear process for finding researchers, physicians, and graduate students who can review your teams' work, including how to reach out, what to ask for, and how to keep them involved.",
   },
   {
     title: "Other chapter leaders to learn from",
@@ -110,7 +106,7 @@ export default function StartAChapterPage() {
             Founding a chapter means leading an organization at your school,
             which involves recruiting members, organizing them into project
             teams, and seeing those projects through to the end of the year. You
-            will have our nonprofit status, funding, and materials behind you,
+            will have our nonprofit status and materials behind you,
             along with people to ask when something goes wrong.
           </p>
         }

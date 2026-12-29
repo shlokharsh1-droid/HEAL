@@ -26,11 +26,11 @@ const goals = [
   },
   {
     title: "Keep cost from deciding who takes part",
-    body: "Materials, hardware, and entry fees can quietly limit which students participate, so we cover those costs through chapter micro-grants wherever we are able to.",
+    body: "Materials, hardware, and entry fees can quietly limit which students participate, so our fiscal sponsorship lets chapters accept tax-deductible donations and apply for grants to cover those costs.",
   },
   {
-    title: "Connect students with experienced mentors",
-    body: "Student projects improve quickly with good feedback, so we pair teams with researchers, physicians, and graduate students who can review their methods and point out problems early.",
+    title: "Help students find experienced mentors",
+    body: "Student projects improve quickly with good feedback, so we give chapters guidelines for reaching out to researchers, physicians, and graduate students who can review their methods and point out problems early.",
   },
   {
     title: "Build chapters that outlast their founders",
@@ -57,7 +57,7 @@ const focusAreas = [
     key: "research" as const,
     name: "Research",
     lede: "For members who are drawn to the science and the evidence behind it.",
-    body: "Research teams design original studies or write structured literature reviews with guidance from mentors who do research professionally. Members learn to frame a question, review the existing evidence, collect and analyze data, and write up their findings to an academic standard.",
+    body: "Research teams design original studies or write structured literature reviews with feedback from mentors they reach out to using our guidelines. Members learn to frame a question, review the existing evidence, collect and analyze data, and write up their findings to an academic standard.",
     examples: [
       "A survey study of health habits among teenagers",
       "A systematic review of a treatment or intervention",
